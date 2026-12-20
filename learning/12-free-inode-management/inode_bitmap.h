@@ -5,7 +5,8 @@
 #define INODE_COUNT 64u
 #define RESERVED_INODES 2u
 #define INODE_BITMAP_BYTES (INODE_COUNT / 8u)
-typedef struct {
+typedef struct
+{
     uint8_t bits[INODE_BITMAP_BYTES];
     unsigned allocated;
 } InodeBitmap;
